@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/static/Inter-Regular.ttf"),
+    url("../assets/fonts/static/Inter-SemiBold.ttf"),
+    url("../assets/fonts/static/Inter-Bold.ttf");
+}
+
+body {
+  background-color: hsl(0, 0%, 8%);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  font-size: 14px;
+  font-family: "Inter";
+  letter-spacing: 0.2px;
+}
+
+.container {
+  background-color: hsl(0, 0%, 12%);
+  margin: auto;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+  padding: 28px 30px 16px;
+}
+
+img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 26px;
+}
+
+.name {
+  color: hsl(0, 0%, 100%);
+  font-size: 1.75em;
+  margin-bottom: 5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.location {
+  color: hsl(75, 94%, 57%);
+  font-size: 0.98em;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+}
+
+.role {
+  color: hsl(0, 0%, 70%);
+  font-size: 1.05em;
+  margin: 28px 0 22px;
+}
+
+.link {
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(0, 0%, 20%);
+  margin-bottom: 1em;
+  padding: 14px 0;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.link:hover {
+  background-color: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 8%);
+  cursor: pointer;
+}
+
+.attribution {
+  color: hsl(0, 0%, 70%);
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 321px) {
+  body {
+    font-size: 11.5px;
+  }
+
+  .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .attribution {
+    font-size: 0.85em;
+  }
+}
